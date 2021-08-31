@@ -75,4 +75,11 @@
 
 
 ## WEBSTORM CREATE A NEW PROJECT
+I have created a new project WEB
+![](https://github.com/Deepakkilaru/web-mobile-programming/blob/main/Screenshot%20(36).png)
 
+Create html file
+![](https://github.com/Deepakkilaru/web-mobile-programming/blob/main/Screenshot%20(37).png)
+
+## Run html file
+![](https://github.com/Deepakkilaru/web-mobile-programming/blob/main/Screenshot%20(38).png)
