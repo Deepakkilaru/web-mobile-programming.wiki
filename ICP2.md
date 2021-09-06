@@ -93,10 +93,16 @@ I have updated a relevant video on the web page which have various controls like
 ### GOOGLE TASK
 
 My task to create a web page with recent tabs pictures an bell icon is replace of sigin button
+![](https://github.com/Deepakkilaru/web-mobile-programming/blob/main/2.5.PNG)
+
+![](https://github.com/Deepakkilaru/web-mobile-programming/blob/main/Screenshot%20(56).png)
+
+![](https://github.com/Deepakkilaru/web-mobile-programming/blob/main/Screenshot%20(57).png)
+
+![](https://github.com/Deepakkilaru/web-mobile-programming/blob/main/Screenshot%20(58).png)
 
 
-
-
+![](https://github.com/Deepakkilaru/web-mobile-programming/blob/main/Screenshot%20(59).png)
 
 
 # TASK 3
