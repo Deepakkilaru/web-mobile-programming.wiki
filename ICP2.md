@@ -89,6 +89,29 @@ I have updated a relevant video on the web page which have various controls like
 ![](https://github.com/Deepakkilaru/web-mobile-programming/blob/main/2.1.PNG)
 
 
+## TASK 2:
+### GOOGLE TASK
+
+My task to create a web page with recent tabs pictures an bell icon is replace of sigin button
+
+
+
+
+
+
+# TASK 3
+## This task is all about creating the 3 * 3 cube shaped color grid with size of 70 * 70 and center-alignment
+### firstly i have created the structure of the grid container then i have added styling according to the requirement using css styling as shown in the below images
+![](https://github.com/Deepakkilaru/web-mobile-programming/blob/main/Screenshot%20(54).png)
+![](https://github.com/Deepakkilaru/web-mobile-programming/blob/main/Screenshot%20(55).png)
+
+
+
+## OUTPUT:
+![](https://github.com/Deepakkilaru/web-mobile-programming/blob/main/Screenshot%20(53).png)
+
+
+
 
 
 
