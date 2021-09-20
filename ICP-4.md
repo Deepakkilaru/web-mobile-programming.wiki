@@ -5,7 +5,9 @@ THIS IS ASSIGNMENT 4 FOR WEB AND MOBILE PROGRAMMING
 ## Instructor Name:Muhammad Zubair and Alanazi, Ahmed
 
 student: Deepak Kilaru
+
 email id : dk9f4@umsystem.edu
+
 video link: 
 
 
@@ -13,7 +15,9 @@ video link:
 
 TASK 1: 
 
+HOVER TASK 
 
+IN The hover task if we hours the mouse pointer the image will change according to the mouse pointer in the box with the respective information
 
 ![](https://github.com/Deepakkilaru/web-mobile-programming/blob/main/8.PNG)
 
@@ -31,9 +35,11 @@ TASK 1:
 
 
 
-## TASK 2
+## TASK 2 : 
 
+GITHUB USER FINDER TASK:
 
+In the github user finder task will take username as input and returns the user information.
 
 ![](https://github.com/Deepakkilaru/web-mobile-programming/blob/main/1.PNG)
 
